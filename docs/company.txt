@@ -1,0 +1,5 @@
+Acme Robotics is a fictional company founded in 2019 in Bengaluru.
+It builds warehouse robots. The flagship product is the CartBot, which carries up to 80 kg
+and runs for 10 hours on one charge.
+Employees get 24 days of paid leave per year. The office is open Monday to Friday.
+Customer support can be reached through the company help portal.

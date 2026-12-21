@@ -1,0 +1,8 @@
+git add .
+git commit -m "Add project code"target/
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
